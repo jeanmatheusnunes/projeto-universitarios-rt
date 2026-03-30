@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ufpb-red: #d91e36;
+  --color-ufpb-dark: #a01528;
+}
